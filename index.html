@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Günlük Motivasyon</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .kutu {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            width: 300px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="kutu">
+    <h2>🌟 Günün Sözü</h2>
+    <p id="soz">Yükleniyor...</p>
+    <button onclick="yeniSoz()">Yeni Söz</button>
+</div>
+
+<script>
+    const sozler = [
+        "Asla vazgeçme.",
+        "Bugün, hayatının geri kalanının ilk günü.",
+        "Başlamak için mükemmel olmak zorunda değilsin.",
+        "Küçük adımlar büyük sonuçlar getirir.",
+        "Kendine inan.",
+        "Zafer, zafer benimdir diyebilenindir. Başarı ise “başaracağım” diye başlayarak sonunda “başardım” diyenindir. (Mustafa Kemal Atatürk)",
+        "Kazanma isteği ve başarıya ulaşma arzusu birleşirse kişisel mükemmelliğin kapısını açar. (Konfüçyüs)",
+        "Hiçbir şeyden vazgeçme, çünkü sadece kaybedenler vazgeçer. (Abraham Lincoln)",
+        "Başarıya çıkan asansör bozuk. Bekleyerek zaman kaybetmeyin, adım adım merdivenleri çıkmaya başlayın. (Joe Girard)",
+        "Fırsatlar durup dururken karşınıza çıkmaz, onları siz yaratırsınız. (Chris Grosser)",
+        "Şansa çok inanırım ve ne kadar çok çalıştıysam ona o kadar çok sahip oldum. (Thomas Jefferson)",
+        "Bir şeye başlayıp başarısız olmaktan daha kötü tek şey hiçbir şeye başlamamaktır. (Seth Godin)",
+        "Sadece sınırlarını aşmanın riskini alanlar ne kadar ileri gidebildiklerini görürler. (T.S. Elliot)",
+        "Hayat her ne kadar zor görünse de, yapabileceğimiz ve başarabileceğimiz bir şey mutlaka vardır. (Stephen Hawking)",
+    ];
+
+    function yeniSoz() {
+        const rastgele = Math.floor(Math.random() * sozler.length);
+        document.getElementById("soz").innerText = sozler[rastgele];
+    }
+
+    // Sayfa açılınca otomatik söz gelsin
+    yeniSoz();
+</script>
+    
+</body>
+</html>
